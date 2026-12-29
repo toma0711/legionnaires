@@ -1,0 +1,938 @@
+{
+ "updated": "30/12/2026",
+ "countries": [
+  {
+   "name": "אוסטריה",
+   "code": "AT",
+   "players": [
+    {
+     "name": "ליאם חרמש",
+     "club": "גראצר א.ק.",
+     "league": "בונדסליגה",
+     "position": "קישור",
+     "age": 22,
+     "next": "2027-01-22T20:30",
+     "page": "https://www.transfermarkt.com/liam-hermesh/profil/spieler/966008"
+    },
+    {
+     "name": "ליאור גליקליך",
+     "club": "וולפסברגר",
+     "league": "בונדסליגה",
+     "position": "שוער",
+     "age": 23,
+     "next": "2027-01-24T15:30",
+     "page": "https://www.transfermarkt.com/lior-gliklich/profil/spieler/919516"
+    }
+   ]
+  },
+  {
+   "name": "אוקראינה",
+   "code": "UA",
+   "players": [
+    {
+     "name": "בר לין",
+     "club": "קריבבאס",
+     "league": "ליגה ראשונה",
+     "position": "התקפה",
+     "age": 22,
+     "next": "2027-01-28T19:00",
+     "page": "https://www.transfermarkt.com/bar-lin/profil/spieler/966009"
+    },
+    {
+     "name": "רוי נאווי",
+     "club": "קריבבאס",
+     "league": "ליגה ראשונה",
+     "position": "קישור",
+     "age": 22,
+     "next": "2027-01-28T19:00",
+     "page": "https://www.transfermarkt.com/roy-nawi/profil/spieler/966006"
+    }
+   ]
+  },
+  {
+   "name": "אזרבייג'ן",
+   "code": "AZ",
+   "players": [
+    {
+     "name": "רועי קהת",
+     "club": "סומגאיט",
+     "league": "פרמייר ליג",
+     "position": "קישור",
+     "age": 34,
+     "next": "2027-01-22T14:00",
+     "page": "https://www.transfermarkt.com/roi-kahat/profil/spieler/32928"
+    },
+    {
+     "name": "דוד דגו",
+     "club": "שמאחי",
+     "league": "פרמייר ליג",
+     "position": "קישור",
+     "age": 25,
+     "next": "2027-01-23T12:00",
+     "page": "https://www.transfermarkt.com/david-dego/profil/spieler/782480"
+    }
+   ]
+  },
+  {
+   "name": "איטליה",
+   "code": "IT",
+   "players": [
+    {
+     "name": "עומרי גאנדלמן",
+     "club": "לצ'ה",
+     "league": "סרייה א'",
+     "position": "קישור",
+     "age": 26,
+     "next": "2027-01-03T16:00",
+     "page": "https://www.transfermarkt.com/omri-gandelman/profil/spieler/780548"
+    },
+    {
+     "name": "צ'אד טאייב",
+     "club": "ג'נואה",
+     "league": "נוער",
+     "position": "קישור",
+     "age": 19,
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Chad+Taieb"
+    },
+    {
+     "name": "יואב ריבק",
+     "club": "יובנטוס",
+     "league": "נוער",
+     "position": "שוער",
+     "age": 16,
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Yoav+Ribak"
+    }
+   ]
+  },
+  {
+   "name": "איי פארו",
+   "code": "FO",
+   "players": [
+    {
+     "name": "תום עמוס",
+     "club": "רונאביק",
+     "league": "ליגה ראשונה",
+     "position": "שוער",
+     "age": 28,
+     "page": "https://www.transfermarkt.com/tom-amos/profil/spieler/349335"
+    }
+   ]
+  },
+  {
+   "name": "אנגליה",
+   "code": "GB-ENG",
+   "players": [
+    {
+     "name": "ענאן חלאילי",
+     "club": "קריסטל פאלאס",
+     "league": "פרמייר ליג",
+     "position": "הגנה",
+     "age": 22,
+     "next": "2026-12-30T21:30",
+     "page": "https://www.transfermarkt.com/anan-khalaili/profil/spieler/945021"
+    },
+    {
+     "name": "ליסב עיסאת",
+     "club": "בריסטול סיטי",
+     "league": "צ'מפיונשיפ",
+     "position": "הגנה",
+     "age": 21,
+     "page": "https://www.transfermarkt.com/lisav-eissat/profil/spieler/1057319"
+    },
+    {
+     "name": "מנור סולומון",
+     "club": "ווסטהאם",
+     "league": "צ'מפיונשיפ",
+     "position": "התקפה",
+     "age": 27,
+     "page": "https://www.transfermarkt.com/manor-solomon/profil/spieler/396638"
+    },
+    {
+     "name": "דניאל פרץ",
+     "club": "סאות'המפטון",
+     "league": "צ'מפיונשיפ",
+     "position": "שוער",
+     "age": 26,
+     "page": "https://www.transfermarkt.com/daniel-peretz/profil/spieler/468539"
+    },
+    {
+     "name": "יואב שדה",
+     "club": "לונדון ליונס",
+     "league": "ליגה שמינית",
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Yoav+Sade"
+    }
+   ]
+  },
+  {
+   "name": "אסטוניה",
+   "code": "EE",
+   "players": [
+    {
+     "name": "דניאל שבייקוב",
+     "club": "טאלין",
+     "league": "ליגה שנייה",
+     "position": "הגנה",
+     "age": 27,
+     "page": "https://www.transfermarkt.com/daniil-shevyakov/profil/spieler/445560"
+    }
+   ]
+  },
+  {
+   "name": "ארה\"ב",
+   "code": "US",
+   "players": [
+    {
+     "name": "עידו זלצר-זובידה",
+     "club": "אינטר מיאמי",
+     "league": "MLS",
+     "position": "התקפה",
+     "age": 21,
+     "next": "2027-01-19T19:00",
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Ido+Zeltzer-Zubida"
+    },
+    {
+     "name": "רן בנימין",
+     "club": "דאלאס",
+     "league": "MLS",
+     "position": "קישור",
+     "age": 22,
+     "next": "2027-02-18T03:00",
+     "page": "https://www.transfermarkt.com/ran-binyamin/profil/spieler/984971"
+    },
+    {
+     "name": "תאי בריבו",
+     "club": "די.סי. יונייטד",
+     "league": "MLS",
+     "position": "התקפה",
+     "age": 28,
+     "next": "2027-02-07T22:00",
+     "page": "https://www.transfermarkt.com/tai-baribo/profil/spieler/492252"
+    },
+    {
+     "name": "דור תורג׳מן",
+     "club": "ניו אינגלנד רבולושן",
+     "league": "MLS",
+     "position": "התקפה",
+     "age": 23,
+     "next": "2027-02-17T02:00",
+     "page": "https://www.transfermarkt.com/dor-turgeman/profil/spieler/703460"
+    },
+    {
+     "name": "עיליי פיינגולד",
+     "club": "ניו אינגלנד רבולושן",
+     "league": "MLS",
+     "position": "הגנה",
+     "age": 22,
+     "next": "2027-02-17T02:00",
+     "page": "https://www.transfermarkt.com/ilay-feingold/profil/spieler/945017"
+    },
+    {
+     "name": "אור בלוריאן",
+     "club": "ספורטינג קנזס סיטי",
+     "league": "MLS",
+     "position": "הגנה",
+     "age": 26,
+     "next": "2027-01-30T19:30",
+     "page": "https://www.transfermarkt.com/or-blorian/profil/spieler/468540"
+    },
+    {
+     "name": "סייד אבו פרחי",
+     "club": "קולורדו ראפידס",
+     "league": "MLS",
+     "position": "התקפה",
+     "age": 20,
+     "next": "2027-02-13T20:00",
+     "page": "https://www.transfermarkt.com/sayed-abu-farchi/profil/spieler/1002520"
+    },
+    {
+     "name": "ליאל עבדה",
+     "club": "שארלוט",
+     "league": "MLS",
+     "position": "התקפה",
+     "age": 25,
+     "next": "2027-02-02T19:00",
+     "page": "https://www.transfermarkt.com/liel-abada/profil/spieler/519514"
+    },
+    {
+     "name": "עידן טוקלומטי",
+     "club": "שארלוט",
+     "league": "MLS",
+     "position": "התקפה",
+     "age": 22,
+     "next": "2027-02-02T19:00",
+     "page": "https://www.transfermarkt.com/idan-toklomati/profil/spieler/950443"
+    },
+    {
+     "name": "יניב בזיני",
+     "club": "אורנג' קאונטי",
+     "league": "USL",
+     "position": "התקפה",
+     "age": 27,
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Yaniv+Bazini"
+    },
+    {
+     "name": "אלון דרעי",
+     "club": "ג'ורג'יה טורמנטה",
+     "league": "USL 1 (ליגה שלישית)",
+     "position": "קישור",
+     "age": 26,
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Alon+Deri"
+    },
+    {
+     "name": "דניס קריוצ'נקוב",
+     "club": "וואן נוקסוויל",
+     "league": "USL League One",
+     "position": "התקפה",
+     "age": 22,
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Denis+Krioutchenkov"
+    },
+    {
+     "name": "תמיר רטוביץ",
+     "club": "לוס אנג'לס FC 2",
+     "league": "MLS Next Pro",
+     "position": "קישור",
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Tamir+Ratoviz"
+    },
+    {
+     "name": "מייקל צ`ילאקה",
+     "club": "ניו יורק קוסמוס",
+     "league": "USL League One",
+     "position": "הגנה",
+     "age": 26,
+     "page": "https://www.transfermarkt.com/michael-chilaka/profil/spieler/625035"
+    },
+    {
+     "name": "רועי מוסקוביץ",
+     "club": "קאפו FC",
+     "league": "USL League Two",
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Roi+Moskowitz"
+    },
+    {
+     "name": "ארי חייק",
+     "club": "ניו יורק רד בולס",
+     "league": "אקדמיה",
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Ari+Hayak"
+    }
+   ]
+  },
+  {
+   "name": "בולגריה",
+   "code": "BG",
+   "players": [
+    {
+     "name": "אריק גאורגייב",
+     "club": "ספטמברי טרבל",
+     "league": "ליגה שלישית",
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Erik+Georgiev"
+    }
+   ]
+  },
+  {
+   "name": "בלארוס",
+   "code": "BY",
+   "players": [
+    {
+     "name": "מהדי מחאג'נה",
+     "club": "מינסקויה מורה",
+     "league": "ליגה שנייה",
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Mahdy+Mhajne"
+    }
+   ]
+  },
+  {
+   "name": "בלגיה",
+   "code": "BE",
+   "players": [
+    {
+     "name": "סוף פודגוראנו",
+     "club": "קורטרייק",
+     "league": "ליגה ראשונה",
+     "position": "התקפה",
+     "age": 24,
+     "next": "2027-01-09T13:30",
+     "page": "https://www.transfermarkt.com/suf-podgoreanu/profil/spieler/540827"
+    }
+   ]
+  },
+  {
+   "name": "ברזיל",
+   "code": "BR",
+   "players": [
+    {
+     "name": "רפאל דה לה סוסה",
+     "club": "אוטו אספורטה",
+     "league": "ליגה אזורית",
+     "position": "התקפה",
+     "age": 30,
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Raphael+de+la+Sousa"
+    }
+   ]
+  },
+  {
+   "name": "גאורגיה",
+   "code": "GE",
+   "players": [
+    {
+     "name": "אביאל זרגרי",
+     "club": "דילה גורי",
+     "league": "ליגה ראשונה",
+     "position": "קישור",
+     "age": 24,
+     "page": "https://www.transfermarkt.com/aviel-zargari/profil/spieler/668676"
+    },
+    {
+     "name": "אווקה אשטה",
+     "club": "דינמו בטומי",
+     "league": "ליגה ראשונה",
+     "position": "קישור",
+     "age": 27,
+     "page": "https://www.transfermarkt.com/awaka-ashta/profil/spieler/538303"
+    },
+    {
+     "name": "ליאור משנסקי",
+     "club": "גוניו",
+     "league": "ליגה שנייה",
+     "position": "קישור",
+     "age": 20,
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Lior+Mashansky"
+    }
+   ]
+  },
+  {
+   "name": "גרמניה",
+   "code": "DE",
+   "players": [
+    {
+     "name": "ג'ואל אבו חנא",
+     "club": "אוסנברוק",
+     "league": "בונדסליגה 2",
+     "position": "הגנה",
+     "age": 28,
+     "next": "2027-01-09T13:30",
+     "page": "https://www.transfermarkt.com/joel-abu-hanna/profil/spieler/267330"
+    },
+    {
+     "name": "ג'וזף גנדה",
+     "club": "אינגולשטאדט",
+     "league": "ליגה 3",
+     "position": "קישור",
+     "age": 29,
+     "next": "2027-01-05T14:00",
+     "page": "https://www.transfermarkt.com/joseph-ganda/profil/spieler/456929"
+    },
+    {
+     "name": "עומר חנין",
+     "club": "האפלזה",
+     "league": "ליגה 3",
+     "position": "שוער",
+     "age": 28,
+     "next": "2027-01-17T17:30",
+     "page": "https://www.transfermarkt.com/omer-hanin/profil/spieler/211530"
+    },
+    {
+     "name": "דורון ברוק",
+     "club": "מכבי ברלין",
+     "league": "ליגה חמישית",
+     "page": "https://www.transfermarkt.com/doron-bruck/profil/spieler/332309"
+    },
+    {
+     "name": "פטר אלוהאב",
+     "club": "פיפינסריד",
+     "league": "ליגה חמישית",
+     "position": "הגנה",
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Petter+Elwahab"
+    },
+    {
+     "name": "עדי מונדיה",
+     "club": "ויקטוריה במנטאל",
+     "league": "ליגה שישית",
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Adi+Mondia"
+    }
+   ]
+  },
+  {
+   "name": "דרום קוריאה",
+   "code": "KR",
+   "players": [
+    {
+     "name": "עבדאללה חליחל",
+     "club": "גאנגוון",
+     "league": "ליגה ראשונה",
+     "position": "התקפה",
+     "age": 25,
+     "next": "2027-02-10T12:00",
+     "page": "https://www.transfermarkt.com/abdallah-hleihel/profil/spieler/704072"
+    }
+   ]
+  },
+  {
+   "name": "הולנד",
+   "code": "NL",
+   "players": [
+    {
+     "name": "אוסקר גלוך",
+     "club": "אייאקס",
+     "league": "ליגה ראשונה",
+     "position": "קישור",
+     "age": 22,
+     "next": "2027-01-05T19:15",
+     "page": "https://www.transfermarkt.com/oscar-gloukh/profil/spieler/930571"
+    },
+    {
+     "name": "סתיו למקין",
+     "club": "טוונטה",
+     "league": "ליגה ראשונה",
+     "position": "הגנה",
+     "age": 23,
+     "next": "2027-01-08T21:00",
+     "page": "https://www.transfermarkt.com/stav-lemkin/profil/spieler/761326"
+    },
+    {
+     "name": "יובל רנון",
+     "club": "ויטסה ארנהם",
+     "league": "ליגה שנייה",
+     "position": "קישור",
+     "age": 20,
+     "next": "2027-01-10T17:45",
+     "page": "https://www.transfermarkt.com/yuval-ranon/profil/spieler/1042450"
+    },
+    {
+     "name": "אופק לוי",
+     "club": "טוונטה / הראקלס",
+     "league": "נוער",
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Ofek+Levy"
+    }
+   ]
+  },
+  {
+   "name": "הונגריה",
+   "code": "HU",
+   "players": [
+    {
+     "name": "רותם קלר",
+     "club": "דברצן",
+     "league": "ליגה ראשונה",
+     "position": "הגנה",
+     "age": 24,
+     "next": "2027-01-30T15:00",
+     "page": "https://www.transfermarkt.com/rotem-keller/profil/spieler/781572"
+    }
+   ]
+  },
+  {
+   "name": "הונג קונג",
+   "code": "HK",
+   "players": [
+    {
+     "name": "עמית שחר",
+     "club": "שאם שוי פו",
+     "league": "ליגה שנייה",
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Amit+Shahar"
+    }
+   ]
+  },
+  {
+   "name": "וייטנאם",
+   "code": "VN",
+   "players": [
+    {
+     "name": "יובל שדה",
+     "club": "פ.צ האנוי",
+     "league": "V- League 1",
+     "position": "קישור",
+     "age": 26,
+     "next": "2027-01-10T14:15",
+     "page": "https://www.transfermarkt.com/yuval-sade/profil/spieler/661754"
+    }
+   ]
+  },
+  {
+   "name": "טורקיה",
+   "code": "TR",
+   "players": [
+    {
+     "name": "דיא סבע",
+     "club": "אמדספור",
+     "league": "ליגה ראשונה",
+     "position": "קישור",
+     "age": 34,
+     "next": "2027-01-12T17:00",
+     "page": "https://www.transfermarkt.com/dia-saba/profil/spieler/193928"
+    },
+    {
+     "name": "רמזי ספורי",
+     "club": "אנטליהספור",
+     "league": "ליגה שנייה",
+     "position": "קישור",
+     "age": 31,
+     "next": "2027-01-09T15:00",
+     "page": "https://www.transfermarkt.com/ramzi-safouri/profil/spieler/204116"
+    }
+   ]
+  },
+  {
+   "name": "יוון",
+   "code": "GR",
+   "players": [
+    {
+     "name": "ניב אליאסי",
+     "club": "לבדיאקוס",
+     "league": "ליגה ראשונה",
+     "position": "שוער",
+     "age": 24,
+     "next": "2027-01-09T17:00",
+     "page": "https://www.transfermarkt.com/niv-eliasi/profil/spieler/912586"
+    },
+    {
+     "name": "ניר טל",
+     "club": "סארוניקוס",
+     "league": "ליגה שלישית",
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Nir+Tal"
+    }
+   ]
+  },
+  {
+   "name": "יפן",
+   "code": "JP",
+   "players": [
+    {
+     "name": "דין דוד",
+     "club": "יוקוהמה מרינוס",
+     "league": "ליגה ראשונה",
+     "position": "התקפה",
+     "age": 30,
+     "next": "2027-02-13T06:00",
+     "page": "https://www.transfermarkt.com/dean-david/profil/spieler/314129"
+    },
+    {
+     "name": "נטע לביא",
+     "club": "מצ'ידה זלביה",
+     "league": "ליגה ראשונה",
+     "position": "קישור",
+     "age": 30,
+     "next": "2027-02-11T14:15",
+     "page": "https://www.transfermarkt.com/neta-lavi/profil/spieler/470811"
+    }
+   ]
+  },
+  {
+   "name": "מולדובה",
+   "code": "MD",
+   "players": [
+    {
+     "name": "תומר כץ",
+     "club": "פוליטהניקה קישינב",
+     "league": "סופרליגה",
+     "position": "הגנה",
+     "age": 20,
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Tomer+Katz"
+    }
+   ]
+  },
+  {
+   "name": "מונטנגרו",
+   "code": "ME",
+   "players": [
+    {
+     "name": "רון רוזין",
+     "club": "ארסנל טיבאט",
+     "league": "ליגה ראשונה",
+     "position": "קישור",
+     "age": 25,
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Ron+Rozin"
+    }
+   ]
+  },
+  {
+   "name": "מקסיקו",
+   "code": "MX",
+   "players": [
+    {
+     "name": "יהושע שטרימלינג",
+     "club": "קלוב אמריקה U23",
+     "league": "ליגת U23",
+     "position": "הגנה",
+     "age": 23,
+     "page": "https://www.transfermarkt.com/joshua-strimling/profil/spieler/874963"
+    }
+   ]
+  },
+  {
+   "name": "נורווגיה",
+   "code": "NO",
+   "players": [
+    {
+     "name": "ניקיטה חייקין",
+     "club": "בודו גלימט",
+     "league": "ליגה ראשונה",
+     "position": "שוער",
+     "age": 31,
+     "next": "2027-01-05T19:00",
+     "page": "https://www.transfermarkt.com/nikita-haikin/profil/spieler/255440"
+    }
+   ]
+  },
+  {
+   "name": "סין",
+   "code": "CN",
+   "players": [
+    {
+     "name": "ברק בראונשטיין",
+     "club": "קינגדאו ווסט קוסט",
+     "league": "ליגה ראשונה",
+     "position": "קישור",
+     "age": 27,
+     "page": "https://www.transfermarkt.com/barak-braunshtain/profil/spieler/481872"
+    },
+    {
+     "name": "עדן קארצב",
+     "club": "שנזן פנג סיטי",
+     "league": "ליגה ראשונה",
+     "position": "קישור",
+     "age": 26,
+     "page": "https://www.transfermarkt.com/eden-kartsev/profil/spieler/396640"
+    }
+   ]
+  },
+  {
+   "name": "סינגפור",
+   "code": "SG",
+   "players": [
+    {
+     "name": "יניר בן אליעזר",
+     "club": "האוגאנג יונייטד 2",
+     "league": "ליגה שנייה",
+     "position": "התקפה",
+     "age": 20,
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Yanir+Ben+Eliezer"
+    }
+   ]
+  },
+  {
+   "name": "סלובקיה",
+   "code": "SK",
+   "players": [
+    {
+     "name": "יונתן מולדר",
+     "club": "טרנצין",
+     "league": "ליגה ראשונה",
+     "position": "הגנה",
+     "age": 24,
+     "next": "2027-02-06T16:30",
+     "page": "https://www.transfermarkt.com/jonathan-mulder/profil/spieler/594277"
+    },
+    {
+     "name": "משה חלבי",
+     "club": "ספישסקה נובה וס",
+     "league": "ליגה שלישית",
+     "position": "קישור",
+     "age": 23,
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Moshe+Halabi"
+    }
+   ]
+  },
+  {
+   "name": "ספרד",
+   "code": "ES",
+   "players": [
+    {
+     "name": "רוי רביבו",
+     "club": "אלצ'ה",
+     "league": "לה ליגה",
+     "position": "הגנה",
+     "age": 23,
+     "next": "2027-01-03T19:30",
+     "page": "https://www.transfermarkt.com/roy-revivo/profil/spieler/919538"
+    },
+    {
+     "name": "תאי עבד",
+     "club": "ריאל ואיאדוליד",
+     "league": "ליגה שנייה",
+     "position": "התקפה",
+     "age": 22,
+     "next": "2027-01-02T19:30",
+     "page": "https://www.transfermarkt.com/tai-abed/profil/spieler/921345"
+    },
+    {
+     "name": "אוריין גורן",
+     "club": "ברצלונה אתלטיק",
+     "league": "ליגה רביעית",
+     "position": "קישור",
+     "age": 17,
+     "next": "2027-01-09T18:00",
+     "page": "https://www.transfermarkt.com/orian-goren/profil/spieler/1296923"
+    }
+   ]
+  },
+  {
+   "name": "סרביה",
+   "code": "RS",
+   "players": [
+    {
+     "name": "מוחמד אבו פאני",
+     "club": "הכוכב האדום בלגרד",
+     "league": "ליגה ראשונה",
+     "position": "קישור",
+     "age": 28,
+     "next": "2027-02-06T19:00",
+     "page": "https://www.transfermarkt.com/mohammad-abu-fani/profil/spieler/414243"
+    },
+    {
+     "name": "חסן חילו",
+     "club": "רדניצקי 1923",
+     "league": "ליגה ראשונה",
+     "position": "הגנה",
+     "age": 27,
+     "next": "2027-01-28T19:00",
+     "page": "https://www.transfermarkt.com/hassan-hilu/profil/spieler/518402"
+    }
+   ]
+  },
+  {
+   "name": "פולין",
+   "code": "PL",
+   "players": [
+    {
+     "name": "בן לדרמן",
+     "club": "ווייצ'יסטה קרקוב",
+     "league": "ליגה ראשונה",
+     "position": "קישור",
+     "age": 26,
+     "next": "2027-01-31T18:30",
+     "page": "https://www.transfermarkt.com/ben-lederman/profil/spieler/366929"
+    }
+   ]
+  },
+  {
+   "name": "פורטוגל",
+   "code": "PT",
+   "players": [
+    {
+     "name": "כארם זועבי",
+     "club": "טורנסה",
+     "league": "ליגה שנייה",
+     "position": "התקפה",
+     "age": 20,
+     "next": "2027-01-03T17:30",
+     "page": "https://www.transfermarkt.com/karem-zoabi/profil/spieler/982557"
+    },
+    {
+     "name": "עומרי לויתן",
+     "club": "סברוזו",
+     "league": "ליגה חמישית",
+     "position": "קישור",
+     "age": 20,
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Omri+Liviatan"
+    },
+    {
+     "name": "עומרי זועבי",
+     "club": "טורנסה U23",
+     "league": "נוער",
+     "position": "התקפה",
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Omri+Zoabi"
+    }
+   ]
+  },
+  {
+   "name": "צרפת",
+   "code": "FR",
+   "players": [
+    {
+     "name": "מחמוד ג'אבר",
+     "club": "סט. אטיין",
+     "league": "ליגה שנייה",
+     "position": "קישור",
+     "age": 27,
+     "next": "2027-01-04T21:45",
+     "page": "https://www.transfermarkt.com/mahmoud-jaber/profil/spieler/467151"
+    },
+    {
+     "name": "דניאל כהן אגמי",
+     "club": "או ליונה",
+     "league": "National 1",
+     "position": "התקפה",
+     "age": 28,
+     "next": "2027-01-23T19:00",
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Daniel+Cohen+Agami"
+    }
+   ]
+  },
+  {
+   "name": "קפריסין",
+   "code": "CY",
+   "players": [
+    {
+     "name": "גיא קמחי",
+     "club": "אנאגניסי דריניה",
+     "league": "ליגה שנייה",
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Guy+Kimhi"
+    },
+    {
+     "name": "יגאל בקר",
+     "club": "דוקסה",
+     "league": "ליגה שנייה",
+     "position": "שוער",
+     "age": 27,
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Yigal+Becker"
+    },
+    {
+     "name": "נתנאל אראל",
+     "club": "ספרטקוס קיטיו",
+     "league": "ליגה שנייה",
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Nathaniel+Arel"
+    }
+   ]
+  },
+  {
+   "name": "רומניה",
+   "code": "RO",
+   "players": [
+    {
+     "name": "ניקיטה סטוינוב",
+     "club": "דינמו בוקרשט",
+     "league": "ליגה ראשונה",
+     "position": "הגנה",
+     "age": 21,
+     "next": "2027-01-16T19:00",
+     "page": "https://www.transfermarkt.com/nikita-stoinov/profil/spieler/982567"
+    },
+    {
+     "name": "עופרי ארד",
+     "club": "סטיאווה בוקרשט",
+     "league": "ליגה ראשונה",
+     "position": "קישור",
+     "age": 28,
+     "next": "2027-01-17T19:00",
+     "page": "https://www.transfermarkt.com/ofri-arad/profil/spieler/200495"
+    },
+    {
+     "name": "ניב לוי",
+     "club": "פאולשטי",
+     "league": "ליגה שלישית",
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Niv+Levy"
+    },
+    {
+     "name": "רועי זהבי",
+     "club": "פאולשטי",
+     "league": "ליגה שלישית",
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Roy+Zahavi"
+    }
+   ]
+  },
+  {
+   "name": "תאילנד",
+   "code": "TH",
+   "players": [
+    {
+     "name": "יונתן כהן",
+     "club": "בנגקוק יונייטד",
+     "league": "ליגה ראשונה",
+     "position": "התקפה",
+     "age": 30,
+     "next": "2027-01-31T13:00",
+     "page": "https://www.transfermarkt.com/yonatan-cohen/profil/spieler/408026"
+    }
+   ]
+  }
+ ]
+}
