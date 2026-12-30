@@ -157,8 +157,10 @@
     },
     {
      "name": "יואב שדה",
-     "club": "לונדון ליונס",
+     "club": "מכבי לונדון ליונס",
      "league": "ליגה שמינית",
+     "position": "הגנה",
+     "age": 26,
      "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Yoav+Sade"
     }
    ]
@@ -181,15 +183,6 @@
    "name": "ארה\"ב",
    "code": "US",
    "players": [
-    {
-     "name": "עידו זלצר-זובידה",
-     "club": "אינטר מיאמי",
-     "league": "MLS",
-     "position": "התקפה",
-     "age": 21,
-     "next": "2027-01-19T19:00",
-     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Ido+Zeltzer-Zubida"
-    },
     {
      "name": "רן בנימין",
      "club": "דאלאס",
@@ -271,12 +264,13 @@
      "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Yaniv+Bazini"
     },
     {
-     "name": "אלון דרעי",
-     "club": "ג'ורג'יה טורמנטה",
-     "league": "USL 1 (ליגה שלישית)",
-     "position": "קישור",
-     "age": 26,
-     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Alon+Deri"
+     "name": "עידו זלצר-זובידה",
+     "club": "אינטר מיאמי 2",
+     "league": "MLS Next Pro",
+     "position": "התקפה",
+     "age": 21,
+     "next": "2027-01-19T19:00",
+     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Ido+Zeltzer-Zubida"
     },
     {
      "name": "דניס קריוצ'נקוב",
@@ -287,43 +281,12 @@
      "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Denis+Krioutchenkov"
     },
     {
-     "name": "תמיר רטוביץ",
-     "club": "לוס אנג'לס FC 2",
-     "league": "MLS Next Pro",
-     "position": "קישור",
-     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Tamir+Ratoviz"
-    },
-    {
      "name": "מייקל צ`ילאקה",
      "club": "ניו יורק קוסמוס",
      "league": "USL League One",
      "position": "הגנה",
      "age": 26,
      "page": "https://www.transfermarkt.com/michael-chilaka/profil/spieler/625035"
-    },
-    {
-     "name": "רועי מוסקוביץ",
-     "club": "קאפו FC",
-     "league": "USL League Two",
-     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Roi+Moskowitz"
-    },
-    {
-     "name": "ארי חייק",
-     "club": "ניו יורק רד בולס",
-     "league": "אקדמיה",
-     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Ari+Hayak"
-    }
-   ]
-  },
-  {
-   "name": "בולגריה",
-   "code": "BG",
-   "players": [
-    {
-     "name": "אריק גאורגייב",
-     "club": "ספטמברי טרבל",
-     "league": "ליגה שלישית",
-     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Erik+Georgiev"
     }
    ]
   },
@@ -334,7 +297,9 @@
     {
      "name": "מהדי מחאג'נה",
      "club": "מינסקויה מורה",
-     "league": "ליגה שנייה",
+     "league": "ליגה שלישית",
+     "position": "התקפה",
+     "age": 24,
      "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Mahdy+Mhajne"
     }
    ]
@@ -351,20 +316,6 @@
      "age": 24,
      "next": "2027-01-09T13:30",
      "page": "https://www.transfermarkt.com/suf-podgoreanu/profil/spieler/540827"
-    }
-   ]
-  },
-  {
-   "name": "ברזיל",
-   "code": "BR",
-   "players": [
-    {
-     "name": "רפאל דה לה סוסה",
-     "club": "אוטו אספורטה",
-     "league": "ליגה אזורית",
-     "position": "התקפה",
-     "age": 30,
-     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Raphael+de+la+Sousa"
     }
    ]
   },
@@ -433,20 +384,17 @@
      "name": "דורון ברוק",
      "club": "מכבי ברלין",
      "league": "ליגה חמישית",
+     "position": "קישור",
+     "age": 32,
      "page": "https://www.transfermarkt.com/doron-bruck/profil/spieler/332309"
     },
     {
-     "name": "פטר אלוהאב",
+     "name": "פיטר אלוהאב",
      "club": "פיפינסריד",
      "league": "ליגה חמישית",
      "position": "הגנה",
+     "age": 27,
      "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Petter+Elwahab"
-    },
-    {
-     "name": "עדי מונדיה",
-     "club": "ויקטוריה במנטאל",
-     "league": "ליגה שישית",
-     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Adi+Mondia"
     }
    ]
   },
@@ -500,6 +448,8 @@
      "name": "אופק לוי",
      "club": "טוונטה / הראקלס",
      "league": "נוער",
+     "position": "הגנה",
+     "age": 18,
      "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Ofek+Levy"
     }
    ]
@@ -516,18 +466,6 @@
      "age": 24,
      "next": "2027-01-30T15:00",
      "page": "https://www.transfermarkt.com/rotem-keller/profil/spieler/781572"
-    }
-   ]
-  },
-  {
-   "name": "הונג קונג",
-   "code": "HK",
-   "players": [
-    {
-     "name": "עמית שחר",
-     "club": "שאם שוי פו",
-     "league": "ליגה שנייה",
-     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Amit+Shahar"
     }
    ]
   },
@@ -582,12 +520,6 @@
      "age": 24,
      "next": "2027-01-09T17:00",
      "page": "https://www.transfermarkt.com/niv-eliasi/profil/spieler/912586"
-    },
-    {
-     "name": "ניר טל",
-     "club": "סארוניקוס",
-     "league": "ליגה שלישית",
-     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Nir+Tal"
     }
    ]
   },
@@ -623,7 +555,7 @@
      "name": "תומר כץ",
      "club": "פוליטהניקה קישינב",
      "league": "סופרליגה",
-     "position": "הגנה",
+     "position": "קישור",
      "age": 20,
      "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Tomer+Katz"
     }
@@ -640,20 +572,6 @@
      "position": "קישור",
      "age": 25,
      "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Ron+Rozin"
-    }
-   ]
-  },
-  {
-   "name": "מקסיקו",
-   "code": "MX",
-   "players": [
-    {
-     "name": "יהושע שטרימלינג",
-     "club": "קלוב אמריקה U23",
-     "league": "ליגת U23",
-     "position": "הגנה",
-     "age": 23,
-     "page": "https://www.transfermarkt.com/joshua-strimling/profil/spieler/874963"
     }
    ]
   },
@@ -829,6 +747,7 @@
      "club": "טורנסה U23",
      "league": "נוער",
      "position": "התקפה",
+     "age": 19,
      "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Omri+Zoabi"
     }
    ]
@@ -863,8 +782,10 @@
    "players": [
     {
      "name": "גיא קמחי",
-     "club": "אנאגניסי דריניה",
+     "club": "איה נאפה",
      "league": "ליגה שנייה",
+     "position": "קישור",
+     "age": 21,
      "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Guy+Kimhi"
     },
     {
@@ -879,6 +800,8 @@
      "name": "נתנאל אראל",
      "club": "ספרטקוס קיטיו",
      "league": "ליגה שנייה",
+     "position": "התקפה",
+     "age": 18,
      "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Nathaniel+Arel"
     }
    ]
@@ -904,18 +827,6 @@
      "age": 28,
      "next": "2027-01-17T19:00",
      "page": "https://www.transfermarkt.com/ofri-arad/profil/spieler/200495"
-    },
-    {
-     "name": "ניב לוי",
-     "club": "פאולשטי",
-     "league": "ליגה שלישית",
-     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Niv+Levy"
-    },
-    {
-     "name": "רועי זהבי",
-     "club": "פאולשטי",
-     "league": "ליגה שלישית",
-     "page": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Roy+Zahavi"
     }
    ]
   },
